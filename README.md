@@ -1,5 +1,7 @@
 # CaptchaNo MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dishantsinghdev2-captchano-mcp-9c2a3668/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dishantsinghdev2-captchano-mcp-9c2a3668)
+
 [![npm](https://img.shields.io/npm/v/captchano-mcp.svg)](https://www.npmjs.com/package/captchano-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 
